@@ -26,7 +26,7 @@
     "@ngx-translate/http-loader": "^18.1.0",
     "@popperjs/core": "^2.11.8",
     "@zxing/ngx-scanner": "^22.0.1",
-    "ngx-cookie-service": "^22.0.0",
+    "ngx-cookie-service": "^22.2.0",
     "ngx-translate-messageformat-compiler": "^7.3.0",
     "plyr": "^3.8.4",
     "rxjs": "~7.8.2",
